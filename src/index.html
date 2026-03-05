@@ -1,0 +1,285 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate-Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="/public/output.css" rel="stylesheet">
+</head>
+
+<body class="bg-gray-300">
+
+    <div class="flex gap-3 mx-3 mt-3">
+        <!-- side-bar -->
+        <aside class="w-72 h-auto rounded-lg  text-white bg-slate-900">
+            <div>
+
+                <div class=" m-3"> 
+                    <img src="/img/Profile Image.png" alt="" class="m-auto pb-2">
+                </div>
+                <div class="text-center">
+                    <h2 class="font-bold text-xl">Mabas John</h2>
+                    <p class="text-[12px] p-2">Real Estate Builders</p>
+
+                </div>
+
+
+            </div>
+
+            <div class="ml-5 mt-5 leading-5">
+                <p class="bg-black flex justify-around w-40 h-10 items-center rounded"> <i
+                        class="fa-solid fa-tachograph-digital"></i>Dashboard <span class="text-green-700">|</span></p>
+                <p class=""> <i class="fa-regular fa-house m-4"></i>Discover</p>
+                <p> <i class="fa-regular fa-comment-dots m-4"></i>Inbox <span
+                        class="text-white bg-orange-500 rounded-lg h-10 w-20  font-black ml-24">3</span></p>
+                <p> <i class="fa-solid fa-wallet m-4"></i>My Wallet</p>
+                <p> <i class="fa-solid fa-filter m-4"></i>Analytics</p>
+                <p> <i class="fa-regular fa-bell m-4"></i>Notifications <span
+                        class="text-white border-3 bg-green-800 rounded-lg h-10 w-20 font-black ml-10">5</span> </p>
+                <p> <i class="fa-solid fa-gear m-4"></i>Settings</p>
+
+            </div>
+
+            <div class="mt-64 ml-5">
+                <p> <i class="fa-regular fa-circle-question m-4"></i>Help & Support</p>
+                <p> <i class="fa-solid fa-arrow-right-from-bracket m-4"></i><span class="text-red-500">Logout</span></p>
+            </div>
+
+
+
+        </aside>
+        <!-- end side-bar -->
+
+        <!-- main side -->
+
+        <div class=" w-full ">
+            <nav class="flex gap-5 m-3">
+                <span class="text-red-600 border-b-2 font-black border-red-600">
+                    <a href="" class="">Buy</a>
+
+                </span>
+                <a href="">Sell</a>
+                <a href="">Rent</a>
+                <a href="">Compare</a>
+            </nav>
+            <div class="bg-white border-gray-500 h-max">
+
+                <div class="  p-4 flex justify-between font-black">
+                    <h3>249 Results </h3>
+                    <h3>Map View <i class="fa-solid fa-toggle-off mr-4 size-10"></i></h3>
+                </div>
+
+                <div class="flex justify-around items-center ">
+                    <div class=" border-2 rounded-full w-60 h-10 m-3  text-black flex justify-between items-center">
+                        <p class="p-3 text-[12px]">Search Here....</p>
+                        <div class="border-l-2 p-2"><i class="fa-solid fa-magnifying-glass text-orange-500"></i></div>
+                    </div>
+
+                    <div class=" border-2 rounded-full w-32 h-10 m-3  text-black flex justify-between items-center">
+                        <p class="p-3 text-[12px]">Price</p>
+                        <div class=" p-2"><i class="fa-solid fa-dollar-sign text-orange-500 "></i><i
+                                class="fa-solid fa-dollar-sign text-orange-500"></i></div>
+                    </div>
+
+                    <div>
+                        <select name="" id=""
+                            class="rounded-full w-32 h-10  bg-orange-500 text-white p-2 mr-4 text-[12px] ">
+                            <option value="" class="pr-3">2-4 Beds</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <select name="" id="" class="rounded-full w-36 h-10 bg-white  border-2  p-2 mr-4 text-[12px] ">
+                            <option value="" class="pr-3 ">Property Type</option>
+                        </select>
+
+                    </div>
+
+                    <div
+                        class=" border-2 rounded-full w-40 h-10 m-5 mb-5  text-black flex justify-between items-center">
+                        <p class="p-3 text-[12px]">Filters</p>
+                        <div class="  p-2"><i class="fa-solid fa-sliders "></i></div>
+                    </div>
+
+                </div>
+
+                <div class="flex gap-5 ml-5 ">
+                    <span class="text-red-600  font-black">
+                        <a href="" class="">Recommended</a>
+
+                    </span>
+                    <a href="">Popular</a>
+                    <a href="">Nearest</a>
+                </div>
+
+                <div class="flex pt-3 pl-5 ">
+                    <!-- flex Recommended -->
+                    <div>
+                        <div class="grid grid-cols-3  gap-4">
+
+                            <div class="bg-gray-100 border w-60 ">
+                                <img src="/img/Image1.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">The Stables</h5>
+                                    <p class="text-red-600 pt-1">$ 9540.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Terry Lane,
+                                        Golden CO 80403</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="bg-gray-100 border w-60">
+                                <img src="/img/Image2.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">The Old Rectory</h5>
+                                    <p class="text-red-600 pt-1">$ 5999.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Yule Street,
+                                        Arvada CO 80007</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="bg-gray-100 border w-60">
+                                <img src="/img/Image3.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">Holly Cottage</h5>
+                                    <p class="text-red-600 pt-1">$ 2998.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Alice Court,
+                                        Annapolis MD 21401</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="bg-gray-100 border w-60">
+                                <img src="/img/Image4.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">Meadow View</h5>
+                                    <p class="text-red-600 pt-1">$ 9540.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Doane Street,
+                                        Fremont CA 94538</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="bg-gray-100 border w-60">
+                                <img src="/img/Image5.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">Greenacres</h5>
+                                    <p class="text-red-600 pt-1">$ 5999.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Terry Lane,
+                                        Golden CO 80403</p>
+
+                                </div>
+
+                            </div>
+
+                            <div class="bg-gray-100 border w-60">
+                                <img src="/img/Image6.png" alt="" class="p-2">
+                                <div class="pl-2">
+                                    <h5 class="pt-2 font-black">White Cottage</h5>
+                                    <p class="text-red-600 pt-1">$ 2998.99</p>
+                                    <p class="text-[12px] pt-1"> <i class="fa-solid fa-location-dot"></i>Yule Street,
+                                        Arvada CO 80007</p>
+
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="mt-3 flex gap-4 bg-gray-100 p-2 ">
+                            <img src="/img/image7.png" alt="">
+                            <div>
+                                <h2 class="font-black">$ 32,000/ Year</h2>
+                                <p class="mt-2  border-b-red-700 text-"> <i class="fa-solid fa-location-dot "></i>Doane Street,
+                                    Fremont CA 94538</p>
+                            </div>
+                            <i class="fa-regular fa-bookmark ml-10 text-red-600"></i>
+                        </div>
+                    </div>
+                    <!-- end flex Recommended -->
+
+                    <!-- flex Recent Messages -->
+
+                    <div class="ml-20 bg-gray-100 p-3 h-min border ">
+                        <div class="flex justify-between gap-20">
+                            <h2 class="font-black">Recent Messages</h2>
+                            <i class="fa-solid fa-ellipsis-vertical font-black"></i>
+                        </div>
+
+                        <div class="">
+                            <div class="flex gap-3 mt-3">
+                                <img src="/img/profile1.png" alt="">
+                                <div class="text-[12px]">
+                                    <h4 class="font-black">Mabas John</h4>
+                                    <p>Hey, Let me know if you’re still available...</p>
+                                </div>
+                            </div>
+                            <hr>
+
+                            <div class="flex gap-3 mt-3">
+                                <img src="/img/profile2.png" alt="">
+                                <div class="text-[12px]">
+                                    <h4 class="font-black">William Chynita</h4>
+                                    <p>Okay thanks</p>
+                                </div>
+                            </div>
+                            <hr>
+
+                            <div class="flex gap-3 mt-3">
+                                <img src="/img/profile3.png" alt="">
+                                <div class="text-[12px]">
+                                    <h4 class="font-black">Henry David</h4>
+                                    <p>Alright I’ll get back to you ASAP</p>
+                                </div>
+                            </div>
+                            <hr>
+
+                            <div class="flex gap-3 mt-3">
+                                <img src="/img/profile4.png" alt="">
+                                <div class="text-[12px]">
+                                    <h4 class="font-black">Charlotte Flair</h4>
+                                    <p>Sounds good buddy</p>
+                                </div>
+                            </div>
+                            <hr>
+                        </div>
+
+                        <div class="flex justify-between gap-32 pt-10">
+                            <h2 class="font-black">Map View</h2>
+                            <i class="fa-solid fa-ellipsis-vertical font-black"></i>
+
+                        </div>
+                        <div class="pt-3">
+                            <img src="/img/Map.png" alt="">
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+
+
+
+            </div>
+
+
+
+
+        </div>
+        <!-- end main side -->
+    </div>
+
+
+</body>
+
+</html>
